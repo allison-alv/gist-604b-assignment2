@@ -1,8 +1,7 @@
 # QGIS Desktop GIS Projects
-
-**Student:** Allison Alvarado
-**Course:** GIST 604B – Open Source GIS
-**Module:** Module 2 – Desktop GIS with QGIS (Assignment 2)
+**Student:** Allison Alvarado  
+**Course:** GIST 604B – Open Source GIS  
+**Module:** Module 2 – QGIS Desktop GIS (Assignment 2)  
 **University of Arizona**
 
 ## Project Description
@@ -40,6 +39,3 @@ Here are the 10 tutorials I completed from the [QGIS Tutorials and Tips](https:/
  8. [Performing Spatial Joins](https://www.qgistutorials.com/en/docs/3/spatial_joins.html)
  9. [Performing Spatial Queries](https://www.qgistutorials.com/en/docs/3/spatial_queries.html)
 10. [Searching and Downloading OpenStreetMap Data](https://www.qgistutorials.com/en/docs/3/downloading_osm_data.html)
-
-## Reflection
-Working through these hands-on tutorials made several key GIS concepts much clearer, especially how attribute tables connect directly to geometric features on a map and how non-spatial tabular data can be merged using table joins. I also gained a much better intuitive understanding of why choosing the correct Coordinate Reference System (CRS) matters when measuring distances and areas accurately across different regions. The most challenging part was troubleshooting spatial queries and joins when layer boundaries didn't align cleanly or when attribute data had mismatched field types that prevented successful table joins. Learning to clean data and double-check layer projections before running analyses helped me overcome those hurdles. Looking ahead, I anticipate using these skills to analyze spatial patterns for research projects, clean municipal open data, and design clear thematic maps for coursework, academic papers, and future professional projects.
