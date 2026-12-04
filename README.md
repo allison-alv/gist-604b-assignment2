@@ -39,3 +39,32 @@ Here are the 10 tutorials I completed from the [QGIS Tutorials and Tips](https:/
  8. [Performing Spatial Joins](https://www.qgistutorials.com/en/docs/3/spatial_joins.html)
  9. [Performing Spatial Queries](https://www.qgistutorials.com/en/docs/3/spatial_queries.html)
 10. [Searching and Downloading OpenStreetMap Data](https://www.qgistutorials.com/en/docs/3/downloading_osm_data.html)
+
+
+## Repository Structure
+```text
+/
+├── outputs/
+│   ├── Basic_Raster_Styling_and_Analysis_Alvarado.png
+│   ├── Basic_Vector_Styling_Alvarado.png
+│   ├── Importing_Spreadsheets_or_CSV_files_Alvarado.png
+│   ├── Performing_Table_Joins_Alvarado.png
+│   ├── Searching_and_Downloading_OpenStreetMap_Data_alvarado.png
+│   ├── making_a_map_alvarado.png
+│   ├── performing_spatial_joins_alvarado.png
+│   ├── performing_spatial_queries_alvarado.png
+│   ├── working_with_attributes_alvarado.png
+│   └── working_with_projections_alvarado.png
+├── projects/
+│   ├── Basic_Raster_Styling_and_Analysis_Alvarado.qgz
+│   ├── Basic_Vector_Styling_Alvarado.qgz
+│   ├── Importing_Spreadsheets_or_CSV_files_Alvarado.qgz
+│   ├── Making_a_Map_Alvarado.qgz
+│   ├── Performing_Spatial_Queries_Alvarado.qgz
+│   ├── Performing_Table_Joins_Alvarado.qgz
+│   ├── Searching_and_Downloading_OpenStreetMap_Data_alvarado.qgz
+│   ├── performing_spatial_joins_alvarado.qgz
+│   ├── working_with_attributes_alvarado.qgz
+│   └── working_with_projections_alvarado.qgz
+├── LICENSE
+└── README.md
