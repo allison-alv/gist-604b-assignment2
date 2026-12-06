@@ -1,7 +1,7 @@
-# QGIS Desktop GIS Projects
+# Assignment 2: QGIS Projects
 **Student:** Allison Alvarado  
 **Course:** GIST 604B – Open Source GIS  
-**Module:** Module 2 – QGIS Desktop GIS (Assignment 2)  
+**Module:** Module 2 – QGIS Desktop GIS
 **University of Arizona**
 
 ## Project Description
